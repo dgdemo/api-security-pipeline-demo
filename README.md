@@ -2,9 +2,20 @@
 
 A deliberately vulnerable Flask API project demonstrating how to identify, validate, and detect common OWASP API security failures in a CI/CD workflow.
 
+**Level 1: Foundational API Security Lab**, part of an API Security Learning Series (see below).
+
+## API Security Learning Series
+
+This repository is part of a hands-on API Security Learning Series focused on progressively deeper application security engineering. The level below describes the complexity of the *target application*, not the security engineering built around it: the CI/CD pipeline, secure-vs-vulnerable testing, and AI-assisted review demonstrated here are not beginner-level exercises.
+
+| Level | Repo | Focus |
+| --- | --- | --- |
+| 1, Foundational | `api-security-pipeline-demo` (this repo) | VAmPI-based introduction to API security testing, CI/CD security automation, secure-vs-vulnerable comparisons, and AI-assisted review. |
+| 2, Advanced (planned) | `crapi-security-lab` | crAPI-based practice with more realistic application complexity, modern OWASP API Security Top 10 (2023) scenarios, and deeper authorization/business-logic testing. |
+
 ## Purpose
 
-This repository simulates a realistic backend service used by multiple customer organizations (tenants) sharing a single API and datastore. It demonstrates how an Application Security engineer can:
+This repository simulates a backend API with multiple authenticated users accessing shared application resources and demonstrates how an Application Security engineer can:
 
 - Identify and prioritize API security risks
 - Guide secure backend implementation patterns
