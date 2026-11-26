@@ -111,3 +111,6 @@ tmp/
 
 # Ollama experiments
 *.log
+
+# Local Claude Code settings (kept on disk, not tracked)
+.claude/
